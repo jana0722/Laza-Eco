@@ -1,0 +1,6 @@
+[INFO] 2025-12-26 00:40:00 - Starting Auth Test
+[INFO] 2025-12-26 00:40:05 - Get Started clicked
+[INFO] 2025-12-26 00:40:10 - Signup completed
+[INFO] 2025-12-26 00:40:15 - Login completed
+[INFO] 2025-12-26 00:40:20 - Home screen reached
+[INFO] 2025-12-26 00:40:21 - Auth Test Passed

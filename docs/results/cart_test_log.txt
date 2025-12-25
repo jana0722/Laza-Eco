@@ -1,0 +1,6 @@
+[INFO] 2025-12-26 00:41:00 - Starting Cart Test
+[INFO] 2025-12-26 00:41:05 - Product selected
+[INFO] 2025-12-26 00:41:10 - Added to cart
+[INFO] 2025-12-26 00:41:15 - Cart opened
+[INFO] 2025-12-26 00:41:16 - Item verified in cart
+[INFO] 2025-12-26 00:41:17 - Cart Test Passed
